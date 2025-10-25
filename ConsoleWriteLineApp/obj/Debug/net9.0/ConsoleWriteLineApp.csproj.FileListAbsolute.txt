@@ -1,0 +1,14 @@
+C:\GitHub\personal\C-Programmin-Path\CsharpProjects\ConsoleWriteLine\ConsoleWriteLineApp\bin\Debug\net9.0\ConsoleWriteLineApp.exe
+C:\GitHub\personal\C-Programmin-Path\CsharpProjects\ConsoleWriteLine\ConsoleWriteLineApp\bin\Debug\net9.0\ConsoleWriteLineApp.deps.json
+C:\GitHub\personal\C-Programmin-Path\CsharpProjects\ConsoleWriteLine\ConsoleWriteLineApp\bin\Debug\net9.0\ConsoleWriteLineApp.runtimeconfig.json
+C:\GitHub\personal\C-Programmin-Path\CsharpProjects\ConsoleWriteLine\ConsoleWriteLineApp\bin\Debug\net9.0\ConsoleWriteLineApp.dll
+C:\GitHub\personal\C-Programmin-Path\CsharpProjects\ConsoleWriteLine\ConsoleWriteLineApp\bin\Debug\net9.0\ConsoleWriteLineApp.pdb
+C:\GitHub\personal\C-Programmin-Path\CsharpProjects\ConsoleWriteLine\ConsoleWriteLineApp\obj\Debug\net9.0\ConsoleWriteLineApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\GitHub\personal\C-Programmin-Path\CsharpProjects\ConsoleWriteLine\ConsoleWriteLineApp\obj\Debug\net9.0\ConsoleWriteLineApp.AssemblyInfoInputs.cache
+C:\GitHub\personal\C-Programmin-Path\CsharpProjects\ConsoleWriteLine\ConsoleWriteLineApp\obj\Debug\net9.0\ConsoleWriteLineApp.AssemblyInfo.cs
+C:\GitHub\personal\C-Programmin-Path\CsharpProjects\ConsoleWriteLine\ConsoleWriteLineApp\obj\Debug\net9.0\ConsoleWriteLineApp.csproj.CoreCompileInputs.cache
+C:\GitHub\personal\C-Programmin-Path\CsharpProjects\ConsoleWriteLine\ConsoleWriteLineApp\obj\Debug\net9.0\ConsoleWriteLineApp.dll
+C:\GitHub\personal\C-Programmin-Path\CsharpProjects\ConsoleWriteLine\ConsoleWriteLineApp\obj\Debug\net9.0\refint\ConsoleWriteLineApp.dll
+C:\GitHub\personal\C-Programmin-Path\CsharpProjects\ConsoleWriteLine\ConsoleWriteLineApp\obj\Debug\net9.0\ConsoleWriteLineApp.pdb
+C:\GitHub\personal\C-Programmin-Path\CsharpProjects\ConsoleWriteLine\ConsoleWriteLineApp\obj\Debug\net9.0\ConsoleWriteLineApp.genruntimeconfig.cache
+C:\GitHub\personal\C-Programmin-Path\CsharpProjects\ConsoleWriteLine\ConsoleWriteLineApp\obj\Debug\net9.0\ref\ConsoleWriteLineApp.dll
